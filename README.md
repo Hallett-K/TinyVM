@@ -26,6 +26,7 @@ TVMAssembler disassemble path-to-input-file path-to-output-file
 - Exactly one code execution bank and one data bank can be loaded at any time, pointed to by the BNK register for execution and the E register for data (see below)
 - Physical Execution Address (PC): (256 * BNK) + addr
 - Physical Data Address (LDA, STA): (256 * E) + addr
+
 ### Registers
 
 - A: Accumulator
@@ -82,6 +83,11 @@ System:
 0xF1: SLP imm
 0xFE: System reserved - .BANK bank
 0xFF: RST
+
+Addressing
+- Immediates prefixed with $
+- Operations that take a register can take letters A-E
+- Memory locations surrounded by [ ]
 
 Example code:
 
